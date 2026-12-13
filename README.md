@@ -1,9 +1,9 @@
 <div align="center">
   
 
-<img align="center" width="285" height="200" src="https://files.catbox.moe/1k9ai0.png"> 
+<img align="center" width="500" height="190" src="https://file.garden/awZmdVLhufJxhpm6/lv_0_20261213161409-ezgif.com-gif-to-webp-converter.webp"> 
 
-<sub>[**information**](https://rentry.co/jericho)⠀⠀[**ata**](https://arrowhazard.atabook.org/)⠀⠀[**rentry by noah**](https://rentry.co/norman-jayden)</sub> 
+<sub>[**information**](https://rentry.co/pikagirl)⠀⠀[**ata**](https://arrowhazard.atabook.org/)⠀⠀[**rentry by noah**](https://rentry.co/norman-jayden)</sub> 
 
 <div align="center">
 
@@ -11,6 +11,7 @@
     </td>
      <pre style="white-space: pre-wrap; word-wrap: break-word;">
       <td width="30%" valign="top" align="center">
+        
 Friends
         
 [@AKlANGELL](https://github.com/AKlANGELL) [@akpdox](https://github.com/akpdox) [@angelshots](https://github.com/angelshots) [@arkheopss](https://github.com/arkheopss) [@AndriodSentByCyberlif](https://github.com/AndriodSentByCyberlife) [@Bryan-Hodukavich](https://github.com/Bryan-Hodukavich)
