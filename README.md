@@ -7,11 +7,13 @@
 
 <div align="center">
 
-</div>
+<details>
+<summary>ext</summary>
+  
+ <summary></summary><div></summary> 
     </td>
      <pre style="white-space: pre-wrap; word-wrap: break-word;">
       <td width="30%" valign="top" align="center">
-        
 Friends
         
 [@AKlANGELL](https://github.com/AKlANGELL) [@akpdox](https://github.com/akpdox) [@angelshots](https://github.com/angelshots) [@arkheopss](https://github.com/arkheopss) [@AndriodSentByCyberlif](https://github.com/AndriodSentByCyberlife) [@Bryan-Hodukavich](https://github.com/Bryan-Hodukavich)
