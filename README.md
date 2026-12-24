@@ -18,7 +18,7 @@
       <td width="30%" valign="top" align="center">
 Friends
         
-[@AKlANGELL](https://github.com/AKlANGELL) [@akpdox](https://github.com/akpdox) [@angelshots](https://github.com/angelshots) [@arkheopss](https://github.com/arkheopss) [@AndriodSentByCyberlife](https://github.com/AndriodSentByCyberlife) [@Bryan-Hodukavich](https://github.com/Bryan-Hodukavich)
+[@AKlANGELL](https://github.com/AKlANGELL) [@akpdox](https://github.com/akpdox) [@angelshots](https://github.com/angelshots) [@arkheopss](https://github.com/arkheopss) [@AndroidSentByCyberLife](https://github.com/AndroidSentByCyberLife) [@Bryan-Hodukavich](https://github.com/Bryan-Hodukavich)
 [@boyskissing](https://github.com/boyskissing) [@chr1s-hansen](https://github.com/chr1s-hansen) [@catisaa](https://github.com/catisaa) [@decayingcrow](https://github.com/decayingcrow) [@dearlyfwn](https://github.com/dearlyfwn) [@dearestfishes](https://github.com/dearestfishes)
 [@drippysoup](https://github.com/drippysoup) [@eddisode](https://github.com/eddisode) [@enkandikka](https://github.com/enkandikka) [@elysianstar](https://github.com/elysianstar) [@flowerboy](https://github.com/fIowerboy) [@Flayedrocker](https://github.com/Flayedrocker)
 [@goreofbeing](https://github.com/goreofbeing) [@Gajushi-TsM](https://github.com/Gajushi-TsM) [@ghlbli](https://github.com/ghlbli) [@invis-knight](https://github.com/invis-knight) [@KANDYGUTZ](https://github.com/KANDYGUTZ)
