@@ -26,7 +26,7 @@ Friends
 [@Mori-frost](https://github.com/Mori-frost) [@mikethebrave](https://github.com/mikethebrave) [@njqh](https://github.com/njqh) [@newestalbum](https://github.com/newestalbum) [@otterhop](https://github.com/otterhop)
 [@pawnresearch](https://github.com/pawnresearch) [@rubicarbuncle](https://github.com/rubicarbuncle) [@reggression](https://github.com/reggression) [@suujimatsu](https://github.com/suujimatsu)
 [@spacebombed](https://github.com/spacebombed) [@Seasaed](https://github.com/Seasaed) [@syzxuz](https://github.com/syzxuz) [@tellthatmick](https://github.com/tellthatmick) [@TEARY-EYED](https://github.com/TEARY-EYED)
-[@tiniqq](https://github.com/tiniqq) [@telemachus](https://github.com/telemachus) [@traummannn](https://github.com/traummannn) [@tamonsbside](https://github.com/tamonsbside) [@vampire-cheshire](https://github.com/vampire-cheshire)
+[@tiniqq](https://github.com/tiniqq) [@telemachus](https://github.com/telemachus) [@traummannn](https://github.com/traummannn) [@tamonsbside](https://github.com/tamonsbside) [@vampire-cheshire](https://github.com/vampire-cheshire) [@vampirediares](https://github.com/vampirediares)
 [@vysters](https://github.com/vysters) [@wednesdayaddamsss](https://github.com/wednesdayaddamsss) [@WhiskersDream](https://github.com/WhiskersDream) [@wolfcutiee](https://github.com/wolfcutiee) [@5uguru](https://github.com/5uguru)
 if i forgot to add you feel free to let me know
 
